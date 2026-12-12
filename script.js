@@ -434,7 +434,8 @@ function renderFantasticBeasts() {
     const card = document.createElement("article");
     card.className = "fb-card";
     card.addEventListener("click", () => {
-      openModal(item);
+      const url = item.link?.[0]?.url;
+      if (url) window.open(url, "_blank", "noopener,noreferrer");
     });
 
     card.innerHTML = `
