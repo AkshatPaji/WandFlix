@@ -137,7 +137,7 @@ const catalogItems = [
   },
   {
     title: "Quidditch Champions",
-    year: 2003,
+    year: 2024,
     category: "Games",
     description: "A sports video game that allows players to compete in the Quidditch World Cup, featuring teams from around the wizarding world.",
     link: [
@@ -148,7 +148,7 @@ const catalogItems = [
   },
   {
     title: "Harry Potter: Puzzle & Spells",
-    year: 2001,
+    year: 2020,
     category: "Games",
     description: "A puzzle and strategy game where players can cast spells and solve puzzles to progress through the wizarding world.",
     link: [
