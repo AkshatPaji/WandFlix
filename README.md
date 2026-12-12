@@ -4,7 +4,7 @@
 
 so basically, WandFlix is my attempt at making a Netflix-style catalogue for the Wizarding World. instead of browsing through different websites to find movies, games, books and other releases, i wanted to bring everything together in one place.
 
-it's basically Netflix, except everything is magical. well, minus the actual streaming.
+its basically Netflix, except everything is magical. well, minus the actual streaming.
 
 ## The idea
 
