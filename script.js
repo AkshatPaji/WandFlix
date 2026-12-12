@@ -2,15 +2,11 @@ const navbar = document.getElementById("navbar");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const catalogContainer = document.getElementById("catalog");
 
+const searchInput = document.getElementById("search-input");
+let activeCategory = "All";
+
 window.addEventListener("scroll", () => {
   navbar.classList.toggle("scrolled", window.scrollY > 30);
-});
-
-filterButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    filterButtons.forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-  });
 });
 
 const catalogItems = [
@@ -314,5 +310,38 @@ function renderCatalog(items) {
     catalogContainer.appendChild(section);
   });
 }
+
+function applyFilters() {
+  const query = searchInput.value.trim().toLowerCase();
+
+  const filtered = catalogItems.filter((item) => {
+    const matchesCategory =
+      activeCategory === "All" || item.category === activeCategory;
+    const matchesSearch =
+      item.title.toLowerCase().includes(query) ||
+      item.description.toLowerCase().includes(query) ||
+      String(item.year).includes(query);
+
+    return matchesCategory && matchesSearch;
+  });
+
+  if (filtered.length === 0) {
+    catalogContainer.innerHTML = `<p class="empty-state">No Wizarding World titles matched "${searchInput.value}".</p>`;
+    return;
+  }
+
+  renderCatalog(filtered);
+}
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeCategory = btn.dataset.category;
+    applyFilters();
+  });
+});
+
+searchInput.addEventListener("input", applyFilters);
 
 renderCatalog(catalogItems);
