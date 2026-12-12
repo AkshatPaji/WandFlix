@@ -1,42 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WandFlix</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icons/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  
+
   <header class="navbar" id="navbar">
     <div class="nav-left">
-      <a href="#" class="logo">WAND <span>FLIX</span></a>
+      <a href="#" class="logo">WAND<span>FLIX</span></a>
       <nav class="nav-links" id="filter-buttons">
-        <button class="filter-btn active">ALL</button>
-        <button class="filter-btn">BOOKS</button>
-        <button class="filter-btn">MOVIES</button>
-        <button class="filter-btn">SHOWS</button>
-        <button class="filter-btn">GAMES</button>
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Movies">Movies</button>
+        <button class="filter-btn" data-category="Series">Series</button>
+        <button class="filter-btn" data-category="Games">Games</button>
+        <button class="filter-btn" data-category="Books">Books</button>
       </nav>
     </div>
 
-    <input type="text" id="search-input" placeholder="Search..." aria-label="Search Titles">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="Search titles..."
+      aria-label="Search titles"
+    />
   </header>
 
   <section class="hero" id="hero">
     <div class="hero-backdrop"></div>
     <div class="hero-content">
-      <span class="hero-tag">FEATURED GAME - 2023</span>
-      <h1>HOGWARTS LEGACY</h1>
-      <p class="hero-desc">Step into the wizarding world and experience the magic of Hogwarts like never before.</p>
+      <span class="hero-tag">Featured Game • 2023</span>
+      <h1 class="hero-title">Hogwarts Legacy</h1>
+      <p class="hero-desc">
+        Explore an open-world Hogwarts in the 1800s. Brew potions, master spellcraft, tame magical beasts, and uncover an ancient secret threatening the wizarding world.
+      </p>
       <div class="hero-buttons">
-        <a href="https://store.steampowered.com/app/990080/Hogwarts_Legacy/" class="btn-gold" target="_blank">Play Now</a>
-        <a href="https://www.youtube.com/watch?v=1O6Qstncpnc" class="btn-ghost" target="_blank">Learn More</a>
+        <a href="https://store.steampowered.com/app/990080/Hogwarts_Legacy/" target="_blank" rel="noopener" class="btn-gold">
+          PLAY NOW
+        </a>
+        <a href="https://www.youtube.com/watch?v=1O6Qstncpnc" target="_blank" rel="noopener" class="btn-ghost">
+          LEARN MORE
+        </a>
       </div>
     </div>
   </section>
 
   <script src="script.js"></script>
-
 </body>
 </html>
