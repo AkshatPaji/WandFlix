@@ -114,9 +114,9 @@ body {
   align-items: center;
   justify-content: flex-start;
   padding: 6rem 4% 4rem;
-  background-image: url("https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/02/hogwarts-legacy-uk-flag-sales-report.jpg");
+  background-image: url("https://wizardingworlddirect.com/wp-content/uploads/2026/10/Harry-Potter-HBO-Max-Poster.png");
   background-size: cover;
-  background-position: center;
+  background-position: right center;
   background-color: #181524;
 }
 
@@ -130,8 +130,8 @@ body {
 
 .hero-content {
   position: relative;
-  z-index: 2;
-  max-width: 560px;
+  z-index: 1;
+  max-width: 670px;
 }
 
 .hero-tag {
@@ -142,6 +142,12 @@ body {
   letter-spacing: 1px;
   color: var(--gold);
   margin-bottom: 0.65rem;
+}
+.hero-title {
+  font-size: clamp(2.3rem, 4.5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin-bottom: 0.95rem;
 }
 
 .hero-title {

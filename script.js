@@ -182,6 +182,7 @@ const catalogItems = [
     title: "Harry Potter (HBO Original Series)",
     year: 2027,
     category: "TV Shows",
+    poster: "https://contentful.harrypotter.com/usf1vwtuqyxm/4GgXxn5y2MABbAQukLr1mC/00ef8630326ac18ba64e655c76ae1ec0/hp-b1-hbo-book-cover-v2.jpg",
     description: "An HBO original series that follows the adventures of Harry Potter and his friends in the wizarding world.",
     link: [
       {
@@ -193,6 +194,7 @@ const catalogItems = [
     title: "Harry Potter 20th Anniversary: Return to Hogwarts",
     year: 2022,
     category: "TV Shows", 
+    poster: "https://preview.redd.it/the-first-official-poster-im-so-excited-to-see-the-series-v0-n3qkwcp5n3681.jpg?auto=webp&s=3b2c0bcdf41e8fb17a921a9c80b549328e2d9e64",
     description: "A documentary special that celebrates the 20th anniversary of the Harry Potter film series, featuring interviews with the cast and crew.",
     link: [
       {
