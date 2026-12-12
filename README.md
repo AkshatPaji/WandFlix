@@ -29,7 +29,7 @@ no frameworks or libraries. just the basics. i m very dum when it comes to web s
 
 ## Live Website
 
-[WandFlix – Live Demo](ADD_YOUR_LINK_HERE)
+[WandFlix – Live Demo](https://akshatpaji.github.io/WandFlix/)
 
 ## How to run
 
