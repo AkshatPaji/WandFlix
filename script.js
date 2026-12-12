@@ -380,3 +380,81 @@ filterButtons.forEach((btn) => {
 searchInput.addEventListener("input", applyFilters);
 
 renderCatalog(catalogItems);
+
+const fbGrid = document.getElementById("fb-grid");
+const fbSpecialSection = document.getElementById("fb-special");
+
+const fantasticBeastsItems = [
+  {
+    title: "Fantastic Beasts and Where to Find Them",
+    era: "1926 • New York",
+    year: 2016,
+    category: "Fantastic Beasts",
+    poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-Q98iSQb7Ib0uzrv125ztzAHscIqWo-Mm-fJvP1gEA&s=10",
+    description: "Magizoologist Newt Scamander arrives in 1926 New York with a suitcase full of magical creatures just as a mysterious force wreaks havoc on the city.",
+    link: [
+      {
+        url: "https://www.harrypotter.com/discover/films/fantastic-beasts-and-where-to-find-them"
+      }
+    ]
+  },
+  {
+    title: "Fantastic Beasts: The Crimes of Grindelwald",
+    era: "1927 • Paris",
+    year: 2018,
+    category: "Fantastic Beasts",
+    poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf_tITzAB0cdgILKxFa3OpVCSsK1ZWkMu9meRasjwJzw&s=10",
+    description: "Gellert Grindelwald escapes custody and gathers followers in Paris, prompting Albus Dumbledore to enlist his former student Newt Scamander.",
+    link: [
+      {
+        url: "https://www.harrypotter.com/discover/films/fantastic-beasts-the-crimes-of-grindelwald"
+      }
+    ]
+  },
+  {
+    title: "Fantastic Beasts: The Secrets of Dumbledore",
+    era: "1932 • Bhutan",
+    year: 2022,
+    category: "Fantastic Beasts",
+    poster: "https://contentful.harrypotter.com/usf1vwtuqyxm/6XMNq3m3zwqu0Rrs7Z9lv3/d54150ef875a7c458c8baa8532d1a717/fb3-poster.png",
+    description: "Bound by a blood pact, Dumbledore tasks Newt and a small team of wizards and witches with stopping Grindelwald from seizing control of the wizarding world.",
+    link: [
+      {
+        url: "https://www.harrypotter.com/discover/films/fantastic-beasts-the-secrets-of-dumbledore"
+      }
+    ]
+  }
+];
+
+function renderFantasticBeasts() {
+  if (!fbGrid) return;
+  fbGrid.innerHTML = "";
+
+  fantasticBeastsItems.forEach((item) => {
+    const card = document.createElement("article");
+    card.className = "fb-card";
+    card.addEventListener("click", () => {
+      openModal(item);
+    });
+
+    card.innerHTML = `
+      <div class="fb-card-banner">
+        <span class="fb-era-pill">${item.era}</span>
+        <span class="card-poster-title">${item.title}</span>
+        ${
+          item.poster
+            ? `<img src="${item.poster}" alt="${item.title}" onload="this.previousElementSibling.style.display='none'" onerror="this.remove();" />`
+            : ""
+        }
+      </div>
+      <div class="fb-card-body">
+        <h3 class="fb-card-title">${item.title}</h3>
+        <p class="fb-card-desc">${item.description}</p>
+      </div>
+    `;
+
+    fbGrid.appendChild(card);
+  });
+}
+
+renderFantasticBeasts();
