@@ -272,7 +272,7 @@ const catalogItems = [
 
 function renderCatalog(items) {
   catalogContainer.innerHTML = "";
-  const categories = ["Movies", "TV Shows", "Games", "Books"];
+  const categories = ["Movies", "TV Shows", "Games", "Books", "Plays"];
 
   categories.forEach((category) => {
     const group = items.filter((item) => item.category === category);
